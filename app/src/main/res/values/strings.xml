@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Auto Clicker</string>
+    <string name="accessibility_service_description">Allows Auto Clicker to perform taps at a chosen screen position when you press Start.</string>
+</resources>
